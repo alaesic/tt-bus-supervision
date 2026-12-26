@@ -1,0 +1,30 @@
+# Données générées — JAMAIS versionnées
+data/
+!data/.gitkeep
+
+# Sorties Spark
+**/output/
+**/parquet/
+**/checkpoint/
+
+# Données Hadoop locales
+**/namenode-data/
+**/datanode-data/
+
+# Logs
+*.log
+**/logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+PRIVE/
