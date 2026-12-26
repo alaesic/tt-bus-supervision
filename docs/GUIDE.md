@@ -25,7 +25,7 @@ Ce guide est le point d'entrée unique du dépôt. Il explique comment travaille
 
 | Rôle | Domaine | Responsable | Dossiers principaux |
 |---|---|---|---|
-| 1. Infrastructure + Scrum Master | Cluster, réseau, Docker, Tailscale | (à remplir) | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
+| 1. Infrastructure + Scrum Master | Cluster, réseau, Docker, Tailscale | [@alaesic](https://github.com/alaesic) | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
 | 2. Données | Génération, chargement HDFS, envoi Kafka | (à remplir) | `scripts/ingestion/`, `data/` |
 | 3. Bilan mensuel | Jointure, calculs mensuels, schéma commun | (à remplir) | `src/batch/`, `src/common/`, `scripts/jobs/submit-bilan.sh` |
 | 4. Écran temps réel | Fenêtre 15 min, comparaison direct/batch | (à remplir) | `src/streaming/`, `scripts/jobs/submit-streaming.sh` |
