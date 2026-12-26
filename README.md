@@ -1,6 +1,6 @@
 # tt-bus-supervision
 
-Supervision du réseau de bus de Tan-Tan — Big Data mini-projet (groupe de 4, 4 machines).
+Supervision du réseau de bus de Tan-Tan — Big Data mini-projet.
 
 ---
 
