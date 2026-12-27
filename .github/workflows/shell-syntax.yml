@@ -1,0 +1,21 @@
+name: Shell Script Syntax Check
+
+on:
+  push:
+    branches: [main, feat/*]
+  pull_request:
+    branches: [main, feat/*]
+
+jobs:
+  shell-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check shell script syntax
+        run: |
+          find scripts -name '*.sh' -type f | while read -r file; do
+            bash -n "$file" || { echo "::error file=$file::Syntax error in $file"; exit 1; }
+          done
+          echo "All shell scripts have valid syntax."
