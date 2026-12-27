@@ -11,12 +11,12 @@ Deux livrables principaux, développés avec Spark sur un cluster Hadoop/YARN de
 
 ## Rôles de l'équipe (4 personnes, 4 machines)
 
-| Rôle | Domaine | Dossiers principaux |
-|------|---------|---------------------|
-| **Rôle 1** — Infrastructure + Scrum Master | Cluster, réseau, Docker, Tailscale, Hadoop config | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
-| **Rôle 2** — Données / Ingestion | Génération, chargement HDFS, envoi Kafka | `scripts/ingestion/`, `data/` |
-| **Rôle 3** — Bilan mensuel / Batch | Jointure anti-duplication, calculs mensuels, schéma commun | `src/batch/`, `src/common/`, `scripts/jobs/submit-bilan.sh` |
-| **Rôle 4** — Écran temps réel / Streaming | Fenêtre 15 min, comparaison direct vs batch | `src/streaming/`, `scripts/jobs/submit-streaming.sh` |
+| Rôle | Domaine | Responsable | Dossiers principaux |
+|------|---------|-------------|---------------------|
+| **Rôle 1** — Infrastructure + Scrum Master | Cluster, réseau, Docker, Tailscale, Hadoop config | [@alaesic](https://github.com/alaesic) | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
+| **Rôle 2** — Données / Ingestion | Génération, chargement HDFS, envoi Kafka | [@Abidine02](https://github.com/Abidine02) | `scripts/ingestion/`, `data/` |
+| **Rôle 3** — Bilan mensuel / Batch | Jointure anti-duplication, calculs mensuels, schéma commun | [@abouhafshouda](https://github.com/abouhafshouda) | `src/batch/`, `src/common/`, `scripts/jobs/submit-bilan.sh` |
+| **Rôle 4** — Écran temps réel / Streaming | Fenêtre 15 min, comparaison direct vs batch | [@badriyassine](https://github.com/badriyassine) | `src/streaming/`, `scripts/jobs/submit-streaming.sh` |
 
 ## Structure du dépôt
 
