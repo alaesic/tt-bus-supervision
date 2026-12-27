@@ -59,7 +59,6 @@ Deux livrables principaux, développés avec Spark sur un cluster Hadoop/YARN de
 10. **Étape 9** — Rapport (tous)
 11. **Étape 10** — Démo et dépôt (tous)
 
-Le détail de chaque étape se trouve dans [`GUIDE_COMPLET.md`](./PRIVE/GUIDE_COMPLET.md) et [`docs/GUIDE.md`](./docs/GUIDE.md).
+Le détail de chaque étape se trouve dans [`docs/GUIDE.md`](./docs/GUIDE.md).
 
 ---
-
