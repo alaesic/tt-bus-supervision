@@ -1,12 +1,13 @@
 # Template — Solution apportée (à remplir après résolution)
 
-Ce template sert à documenter la solution d'un problème déjà signalé.
+Ce template sert à documenter la solution d'un problème déjà signalé. Une fois rempli, il doit être copié dans le rapport final, sous la section « ce qui n'a pas marché ».
 
 ## Référence du problème
 
 - Issue GitHub # : (numéro)
-- Ou fichier source : rapport final, section « ce qui n'a pas marché »
 - Auteur du problème : (nom)
+- Étape concernée : 0 à 10
+- Rôle concerné : 1 / 2 / 3 / 4
 
 ## Cause racine
 
@@ -30,7 +31,7 @@ commande 2
 
 ## Vérification
 
-Comment vous avez vérifié que le problème est résolu.
+Comment vous avez vérifié que le problème est résolu (commandes, captures, tests).
 
 ## Impact sur le projet
 

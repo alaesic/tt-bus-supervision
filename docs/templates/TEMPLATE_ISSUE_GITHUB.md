@@ -2,22 +2,22 @@
 
 ## Titre
 
-[Rôle X] [Étape Y] — Description courte du problème
+`[Rôle X] [Étape Y] — Description courte du problème`
 
 ## Corps de l'issue
 
 ### Résumé
-Une phrase sur le problème.
+Une phrase décrivant le problème.
 
 ### Détails
-- **Rôle** : 1/2/3/4
+- **Rôle** : 1 / 2 / 3 / 4
 - **Étape** : 0 à 10
 - **Machine** : bd-master / bd-worker1 / bd-worker2 / bd-worker3
 - **Branche** : `feat/...`
 
 ### Message d'erreur
 ```
-Collez ici le message d'erreur complet
+Collez ici le message d'erreur complet (logs, stack trace, sortie console)
 ```
 
 ### Ce qui a été essayé
@@ -26,10 +26,10 @@ Collez ici le message d'erreur complet
 ### Solution proposée (si connue)
 - ...
 
-### Labels
-- `problème`
-- `étape-X`
-- `rôle-X`
+### Labels à ajouter
+- `problème` ou `question`
+- `étape-X` (ex: `étape-3`)
+- `rôle-X` (ex: `rôle-1`)
 - `bloquant` ou `non-bloquant`
 
 ---
