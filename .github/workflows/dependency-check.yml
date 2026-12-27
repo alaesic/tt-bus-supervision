@@ -1,0 +1,24 @@
+name: Scheduled Dependency Check
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  dependency-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check for outdated Python packages
+        run: |
+          echo "Checking for outdated dependencies..."
+          pip list --outdated --format=columns 2>/dev/null || true
+          echo "Dependency check complete."

@@ -1,0 +1,26 @@
+name: Python Syntax Check
+
+on:
+  push:
+    branches: [main, feat/*]
+  pull_request:
+    branches: [main, feat/*]
+
+jobs:
+  python-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check Python syntax
+        run: |
+          find src tests -name '*.py' -type f | while read -r file; do
+            python -m py_compile "$file" || { echo "::error file=$file::Syntax error in $file"; exit 1; }
+          done
+          echo "All Python files have valid syntax."
