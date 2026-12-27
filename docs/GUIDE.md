@@ -31,10 +31,10 @@ Ce guide est le point d'entrée unique du dépôt. Il explique comment travaille
 
 | Rôle | Domaine | Responsable | Dossiers principaux |
 |------|---------|-------------|---------------------|
-| **Rôle 1** | Infrastructure + Scrum Master | (à remplir) | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
-| **Rôle 2** | Données / Ingestion | (à remplir) | `scripts/ingestion/`, `data/` |
-| **Rôle 3** | Bilan mensuel / Batch | (à remplir) | `src/batch/`, `src/common/`, `scripts/jobs/submit-bilan.sh` |
-| **Rôle 4** | Écran temps réel / Streaming | (à remplir) | `src/streaming/`, `scripts/jobs/submit-streaming.sh` |
+| **Rôle 1** | Infrastructure + Scrum Master | (@alaesic)[https://github.com/alaesic] | `configs/hadoop/`, `configs/spark/`, `scripts/setup/` |
+| **Rôle 2** | Données / Ingestion | (@Abidine02)[https://github.com/Abidine02] | `scripts/ingestion/`, `data/` |
+| **Rôle 3** | Bilan mensuel / Batch | (@abouhafshouda)[https://github.com/abouhafshouda] | `src/batch/`, `src/common/`, `scripts/jobs/submit-bilan.sh` |
+| **Rôle 4** | Écran temps réel / Streaming | (@badriyassine)[https://github.com/badriyassine] | `src/streaming/`, `scripts/jobs/submit-streaming.sh` |
 
 **Scrum Master** : le Rôle 1. Il tient la cadence, note les blocages, ramène le groupe au sujet. Ce n'est pas le chef — il ne distribue pas le travail et ne décide pas de l'architecture.
 
